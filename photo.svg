@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0a0f1e"/>
+    </radialGradient>
+    <radialGradient id="skin" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#c8956c"/>
+      <stop offset="100%" stop-color="#a0714f"/>
+    </radialGradient>
+    <radialGradient id="face" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#d4a07a"/>
+      <stop offset="100%" stop-color="#b07850"/>
+    </radialGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <!-- Subtle grid lines -->
+  <g stroke="#06b6d4" stroke-width="0.3" opacity="0.15">
+    <line x1="0" y1="100" x2="400" y2="100"/>
+    <line x1="0" y1="200" x2="400" y2="200"/>
+    <line x1="0" y1="300" x2="400" y2="300"/>
+    <line x1="0" y1="400" x2="400" y2="400"/>
+    <line x1="100" y1="0" x2="100" y2="500"/>
+    <line x1="200" y1="0" x2="200" y2="500"/>
+    <line x1="300" y1="0" x2="300" y2="500"/>
+  </g>
+  <!-- Body/Suit -->
+  <ellipse cx="200" cy="520" rx="155" ry="120" fill="#0f2044"/>
+  <path d="M 95 420 Q 100 380 140 360 L 200 380 L 260 360 Q 300 380 305 420 Q 320 460 340 500 L 60 500 Q 80 460 95 420Z" fill="#0d1b3e"/>
+  <!-- Shirt/tie -->
+  <path d="M 165 355 L 200 380 L 235 355 L 225 370 L 210 365 L 200 420 L 190 365 L 175 370Z" fill="#f8fafc" opacity="0.9"/>
+  <path d="M 200 375 L 193 400 L 200 450 L 207 400Z" fill="#f59e0b"/>
+  <!-- Neck -->
+  <rect x="183" y="310" width="34" height="50" rx="10" fill="url(#skin)"/>
+  <!-- Head -->
+  <ellipse cx="200" cy="250" rx="80" ry="90" fill="url(#face)"/>
+  <!-- Hair -->
+  <ellipse cx="200" cy="175" rx="82" ry="50" fill="#1a0a00"/>
+  <path d="M 120 230 Q 118 160 200 155 Q 282 160 280 230 Q 270 180 200 178 Q 130 180 120 230Z" fill="#1a0a00"/>
+  <!-- Eyes -->
+  <ellipse cx="170" cy="248" rx="12" ry="9" fill="#0d0a05"/>
+  <ellipse cx="230" cy="248" rx="12" ry="9" fill="#0d0a05"/>
+  <ellipse cx="172" cy="246" rx="5" ry="5" fill="#fff" opacity="0.4"/>
+  <ellipse cx="232" cy="246" rx="5" ry="5" fill="#fff" opacity="0.4"/>
+  <!-- Eyebrows -->
+  <path d="M 155 232 Q 170 226 185 232" stroke="#1a0a00" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 215 232 Q 230 226 245 232" stroke="#1a0a00" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Nose -->
+  <path d="M 200 258 Q 192 275 196 282 Q 200 285 204 282 Q 208 275 200 258Z" fill="#b07050" opacity="0.7"/>
+  <!-- Smile -->
+  <path d="M 180 300 Q 200 316 220 300" stroke="#8a5030" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Ear -->
+  <ellipse cx="120" cy="255" rx="12" ry="18" fill="#c8906a"/>
+  <ellipse cx="280" cy="255" rx="12" ry="18" fill="#c8906a"/>
+  <!-- Glowing accent -->
+  <circle cx="350" cy="60" r="40" fill="#06b6d4" opacity="0.08"/>
+  <circle cx="50" cy="440" r="30" fill="#f59e0b" opacity="0.08"/>
+  <!-- Text hint -->
+  <text x="200" y="490" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#06b6d4" opacity="0.6">← Replace with your photo →</text>
+</svg>
